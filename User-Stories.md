@@ -6,3 +6,4 @@ User Story 2: As a user, I want my email client-server to display message alerts
 
 User story 3: As users, we should be able to send attachments or any type of media file.
 
+User story 4: I should be able to keep my emails protected along with my passwords. 
