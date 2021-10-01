@@ -7,3 +7,5 @@ Meeting 2: Met on September 20th, 2021 at around 3:00 pm. Completed working on t
 Meeting 3: Stayed on the zoom call on 25th September at 4:00 pm. All of us discussed the program and emphasized on the class and sequence diagrams.
 
 Meeting 4: Met on September 29th at 5:00 pm at the Old Main building. Worked on the completion of Sprint 2.
+
+Meeting 5: Started zoom call on September 30th at 9:00 pm. Discussed the server and the way it works.
