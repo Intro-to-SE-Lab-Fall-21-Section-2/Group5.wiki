@@ -1,0 +1,1 @@
+As a user, I want my email client server to display message alerts whenever the email is sent successfully from mail to server or in case  of failure to send the email.
