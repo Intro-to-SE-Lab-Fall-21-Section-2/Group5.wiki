@@ -9,3 +9,5 @@ Meeting 3: Stayed on the zoom call on 25th September at 4:00 pm. All of us discu
 Meeting 4: Met on September 29th at 5:00 pm at the Old Main building. Worked on the completion of Sprint 2.
 
 Meeting 5: Started zoom call on September 30th at 9:00 pm. Discussed the server and the way it works.
+
+Meeting 6: Met on October 15, 2021 to discuss further functionalities to be added on the Sprint 3, plans and how to implement it.
