@@ -10,12 +10,12 @@ Meeting 4: Met on September 29th at 5:00 pm at the Old Main building. Worked on 
 
 Meeting 5: Started zoom call on September 30th at 9:00 pm. Discussed the server and the way it works.
 
-Meeting 6: Met on October 10, 2021 to discuss further functionalities to be added on the Sprint 3, plans and how to implement it.
+Meeting 6: Met on October 10, 2021 at 3:00 pm approx. to discuss further functionalities to be added on the Sprint 3, plans and how to implement it.
 
 Meeting 7: On October 15, we communicated via discord and groupMe for discussing the plans on testing the webMail.
 
-Meeting 8: Met on Oct 17 and worked on database and adding bootstrap. 
+Meeting 8: Met on Oct 17 at 5:00 pm and worked on database and adding bootstrap. 
 
-Meeting 9: Used zoom call to communicate on Oct 19. Worked and finished tasks related forward and reply options.
+Meeting 9: Used zoom call to communicate on Oct 19 at 8:00pm approx. Worked and finished tasks related forward and reply options.
 
-Meeting 10: On Oct 22 at Mitchell Library. Completed working on Sprint 3.
+Meeting 10: On Oct 22 at 11:10 pm in Mitchell Library. Completed working on Sprint 3.
