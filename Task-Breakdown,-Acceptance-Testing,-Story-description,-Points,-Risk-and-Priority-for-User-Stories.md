@@ -1,5 +1,7 @@
 ******Login******
 
+***
+
 Story Description: 
 - User of WebMail should be able to input their username or email and password to get entire access their emails.
 
@@ -23,6 +25,8 @@ Acceptance:
 
 ******Accessing Emails******
 
+***
+
 Story Description: 
 - User of WebMail should be able to access their emails.
 
@@ -42,6 +46,8 @@ Acceptance:
 - Logged-in user can view sent emails
 
 ******Composing, editing and sending emails******
+
+***
 
 Story Description: 
 - User of WebMail should be able to compose, edit and send emails as per their use.
@@ -64,6 +70,8 @@ Acceptance:
 
 ******Sending attachments******
 
+***
+
 Story Description: 
 - User of WebMail should be able to send attachments.
 
@@ -79,3 +87,30 @@ Task Breakdown:
 
 Acceptance:
 - A user with the correct domain and requirement will be able to login and send emails to anyone with the attachments.
+
+******Reply or forward emails******
+
+***
+
+Story Description: 
+- User of WebMail should be able to reply the emails that they received from certain user or forward it.
+
+Points- 3
+
+Risk- Low
+
+Priority- Medium
+
+Task Breakdown:
+- creating the separate click box for reply and forward button.
+- allowing reply button to let user compose email which will reply the email received.
+- allowing forward button to let user to forward the received email to any other email that user wants to.
+- creating a send button on both reply and forward form.
+- letting user to compose and edit emails, and attach attachments either while replying or while forwarding the certain email.
+
+Acceptance:
+- Logged-in user will be able to reply the email he/she received
+- Logged-in user will be able to forward the certain email to any email.
+- User will be able to compose and edit email and also add attachment while replying or forwarding the email.
+- User will be able to view the replied or forwarded emails.
+
