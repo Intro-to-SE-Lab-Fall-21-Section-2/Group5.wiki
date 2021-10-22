@@ -122,3 +122,30 @@ Acceptance:
 - User will be able to compose and edit email and also add attachment while replying or forwarding the email.
 - User will be able to view the replied or forwarded emails.
 
+***
+
+******Searching******
+
+***
+
+Story Description: 
+- User of WebMail should be able to type the keyword and will be able to locate what they search for.
+
+Points- 2
+
+Risk- Low
+
+Priority- High
+
+Task Breakdown:
+- creating a box where user will be able to type the keyword that they want to look for.
+- creating a box named 'search' which user can click.
+- writing a script which will look up the command user entered in all of the database.
+- creating a form which will display the searched keyword.
+- letting the user access the email where they locate the keyword.
+
+Acceptance:
+- user will be able to type-in the keyword they like to find.
+- user will be able to click the search button.
+- After locating the keyword, user will be able to view the emails where they keyword has been located
+- user will be able to access the searched and located file.
