@@ -23,6 +23,8 @@ Acceptance:
 - Only user with correct combination of username and passcode will be authorized to access the mails.
 - Correct username and passcode will lead to the Homepage of the WebMail.
 
+***
+
 ******Accessing Emails******
 
 ***
@@ -44,6 +46,8 @@ Task Breakdown:
 Acceptance:
 - User with the correct login information will be able to display received emails in 'Date-sort' order.
 - Logged-in user can view sent emails
+
+***
 
 ******Composing, editing and sending emails******
 
@@ -68,6 +72,8 @@ Acceptance:
 - User will be able to edit the email that they have composed or written before they send.
 - User can be able to send the email that was composed or edited.
 
+***
+
 ******Sending attachments******
 
 ***
@@ -87,6 +93,8 @@ Task Breakdown:
 
 Acceptance:
 - A user with the correct domain and requirement will be able to login and send emails to anyone with the attachments.
+
+***
 
 ******Reply or forward emails******
 
