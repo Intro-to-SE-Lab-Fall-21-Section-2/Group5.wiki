@@ -19,3 +19,5 @@ Meeting 8: Met on Oct 17 at 5:00 pm and worked on database and adding bootstrap.
 Meeting 9: Used zoom call to communicate on Oct 19 at 8:00pm approx. Worked and finished tasks related forward and reply options.
 
 Meeting 10: On Oct 22 at 11:10 pm in Mitchell Library. Completed working on Sprint 3.
+
+Meeting 11: Met on Oct 31, discussed about the planning of Sprint 4.
